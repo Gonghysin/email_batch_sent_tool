@@ -1,0 +1,18 @@
+# 邮件主题（非常重要一定要改）
+subject = "邮件主题示例"
+
+# 发送邮箱信息
+sender_email = "" # 改为你自己的邮箱
+sender_password = "" # 你的邮箱密码或应用专用密码
+
+# 收件人列表和邮件模板
+list_path = "list.csv"
+model_path = "model.md"
+
+# SMTP服务器配置
+# 下面的一般不用改，但需要根据你的邮箱服务商调整
+smtp_server = "smtp.example.com"  # 例如：smtp.gmail.com, smtp.qq.com, smtp.163.com
+smtp_port = 25  # 常见端口：25, 587 (TLS), 465 (SSL)
+use_ssl = False  # 使用SSL时设为True，端口通常为465
+use_tls = False  # 使用TLS时设为True，端口通常为587
+
